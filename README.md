@@ -1,6 +1,6 @@
 ## Mark Damoc
 
-Business Analytics and Information Systems student at Penn State's Smeal College of Business, graduating May 2027. I turn raw data into clear answers for business decisions, with a focus on compensation and benefits, labor markets, marketing performance and AI automation.
+Business Analytics and Information Systems student at Penn State's Smeal College of Business, graduating May 2027. I turn raw data into clear answers for business decisions. My focus is on compensation and benefits, labor markets, marketing performance and AI automation, but I'm eager to keep learning across every area of analytics and technology.
 
 Seeking full-time roles starting summer 2027 in data analytics, business analytics, consulting or AI and technology.
 
