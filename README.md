@@ -16,7 +16,7 @@ Combined four BLS datasets to score all 67 Pennsylvania counties on pay, unemplo
  - Python, pandas, Plotly, Tableau, BLS APIs
 
 **[Sorted: AI Help Desk for Shopify](https://github.com/markdc21/sorted-ai-helpdesk)**
-Built and launched an agentic AI customer support product that reads a store's inbox, looks up real Shopify orders and replies in the store's voice, while every refund or cancellation is checked against limits enforced in code. Live in production on a real store. [Live site](https://sorted-website-sorted11.vercel.app)
+Grew out of my e-commerce project: built and launched an agentic AI customer support service that reads a store's inbox, looks up real Shopify orders and replies in the store's voice, while every refund or cancellation is checked against limits enforced in code. Live in production on a real store. [Live site](https://sorted-website-sorted11.vercel.app)
 
  - TypeScript, Next.js, PostgreSQL, Claude API, Shopify API
 
