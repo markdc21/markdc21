@@ -11,7 +11,7 @@ Seeking full-time roles starting summer 2027 in data analytics, business analyti
 ### Selected Projects
 
 **[Pennsylvania Jobs, Pay & Benefits Atlas](https://github.com/markdc21/pa-county-labor-benefits)**
-Combined four BLS datasets to score all 67 Pennsylvania counties on pay, unemployment, job growth and employer benefit costs. Statewide jobs are 1.6% above 2019, but 44 counties are still below their pre-pandemic level, and real pay grew just 1.7% in five years. Built a model estimating benefit costs by county ($12 to $19 per hour), a shift-share decomposition showing local competitiveness mattered more than industry mix in 82% of counties, and a regression explaining 69% of county pay differences. [Interactive dashboard](https://markdc21.github.io/pa-county-labor-benefits/)
+Combined four BLS datasets to score all 67 Pennsylvania counties on pay, unemployment, job growth and employer benefit costs. Statewide jobs are 1.6% above 2019, but 44 counties are still below their pre-pandemic level, and real pay grew just 1.7% in five years. Built a model estimating benefit costs by county ($12 to $19 per hour), a shift-share decomposition showing local competitiveness mattered more than industry mix in 82% of counties, and a regression explaining 69% of county pay differences. [Interactive dashboard](https://markdc21.github.io/pa-county-labor-benefits/) · [Tableau dashboard](https://public.tableau.com/views/PennsylvaniaCountyLaborAtlas/PACountyLaborAtlas)
 
  - Python, SQL (DuckDB), statsmodels, Plotly, Tableau, pytest, GitHub Actions
 
