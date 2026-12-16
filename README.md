@@ -21,7 +21,7 @@ Grew out of my e-commerce project: built and launched an agentic AI customer sup
  - TypeScript, Next.js, PostgreSQL, Claude API, Shopify API
 
 **[E-commerce & Digital Marketing Analytics](https://github.com/markdc21/ecommerce-marketing-analytics)**
-Ran a Shopify store that generated $4K+ in sales, with a Meta Ads campaign that reached a 2.4x ROAS and drove most of the store's revenue. Tested 6 products and scaled the winner, which drove 92% of tracked purchases on half the spend; a Bayesian model confirms a >99.9% probability it truly converted better. Also built a Python toolkit that scores ads against break-even ROAS and reallocates budget by profit per dollar.
+Ran a Shopify store that generated $4K+ in sales, with a Meta Ads campaign that reached a 2.4x ROAS and drove most of the store's revenue. Tested 6 products and scaled the winner, which drove 92% of tracked purchases on half the spend; a Bayesian model puts the probability that it truly converted better above 99.9%. Also built a Python toolkit that scores ads against break-even ROAS and reallocates budget by profit per dollar.
 
  - Shopify Analytics, Meta Ads, Python, Bayesian A/B testing
 
